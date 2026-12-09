@@ -1,4 +1,4 @@
-# 🚀 Project 06: Self-Hosted n8n & Local Ollama Node
+# 🚀 Self-Hosted n8n & Local Ollama Node
 
 ## 📖 Project Overview
 This project transforms a local Windows machine into a private, automated AI backend. By running **n8n** (a visual workflow engine) inside Docker and connecting it to **Ollama** (running natively on the host), we bypass cloud API costs and privacy concerns. 
